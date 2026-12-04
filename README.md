@@ -50,8 +50,7 @@ Open <http://127.0.0.1:4173>.
 │   ├── docs/resume.pdf        # Public résumé
 │   └── images/
 │       ├── work/              # SVG project illustrations + Open Graph cover
-│       ├── optimized/         # WebP portraits and client screenshots
-│       ├── me/                # Original portrait assets
+│       ├── optimized/         # WebP client screenshots
 │       └── projects/          # Original client screenshots
 ├── site.webmanifest
 ├── robots.txt

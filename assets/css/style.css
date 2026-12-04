@@ -759,30 +759,13 @@ ol {
 
 .about-section {
   display: grid;
-  grid-template-columns: minmax(280px, 0.7fr) 1.3fr;
+  grid-template-columns: minmax(0, 860px);
+  justify-content: center;
   gap: clamp(50px, 9vw, 140px);
   width: min(100%, var(--max-width));
   margin: 0 auto;
   padding: clamp(90px, 11vw, 170px) var(--page-pad);
   border-top: 1px solid var(--line);
-}
-
-.about-portrait {
-  max-width: 410px;
-}
-
-.about-portrait img {
-  width: 100%;
-  aspect-ratio: 2 / 3;
-  object-fit: cover;
-  filter: grayscale(1) contrast(1.04);
-}
-
-.about-portrait p {
-  margin-top: 10px;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 10px;
 }
 
 .about-copy h2 {
@@ -1071,10 +1054,6 @@ ol {
     grid-template-columns: 1fr;
   }
 
-  .about-portrait {
-    width: min(82%, 380px);
-  }
-
   .contact-email {
     font-size: clamp(16px, 4.5vw, 22px);
   }
@@ -1360,12 +1339,6 @@ ol {
 
 .client-section {
   border-top: 3px solid var(--lavender);
-}
-
-.about-portrait img {
-  border: 2px solid var(--ink);
-  box-shadow: 7px 7px 0 var(--lavender);
-  transform: rotate(1deg);
 }
 
 .contact-section {
@@ -1733,12 +1706,6 @@ body {
   font-weight: 600;
 }
 
-.about-portrait img {
-  border: 3px solid var(--ink);
-  box-shadow: 9px 9px 0 var(--lavender);
-  transform: rotate(2deg);
-}
-
 .about-stack {
   border-top: 3px solid var(--ink);
 }
@@ -1814,9 +1781,5 @@ body {
 
   .contribution-card {
     box-shadow: 5px 5px 0 #19191b;
-  }
-
-  .about-portrait img {
-    box-shadow: 6px 6px 0 var(--lavender);
   }
 }
