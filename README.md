@@ -20,7 +20,8 @@ A personal portfolio about making complicated things feel obvious.
 
 - Semantic HTML5 and native `<details>` disclosure
 - Modern CSS with custom properties and grid
-- A small amount of vanilla JavaScript for reveals, the year, and the clarity interaction
+- Self-hosted Inter, Instrument Serif, and IBM Plex Mono font files
+- A small amount of vanilla JavaScript for theme, reveals, the year, and the clarity interaction
 - Hand-authored SVG project illustrations
 - GitHub Pages
 
