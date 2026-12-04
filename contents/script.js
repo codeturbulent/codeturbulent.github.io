@@ -1,93 +1,69 @@
-/* The old Code Turbulent interactions, cleaned up. */
+const header = document.getElementById("site-header");
+const navToggle = document.querySelector(".nav-toggle");
+const primaryNav = document.getElementById("primary-nav");
 
-function showsocial() {
-  document.getElementById("inner").style.display = "block";
-  document.getElementById("socialshow").style.display = "none";
-  document.getElementById("socialhide").style.display = "block";
+function setNavigation(open) {
+  if (!header || !navToggle) return;
+
+  header.classList.toggle("nav-open", open);
+  navToggle.setAttribute("aria-expanded", String(open));
+  navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+  document.body.classList.toggle("nav-open", open);
 }
 
-function hidesocial() {
-  document.getElementById("inner").style.display = "none";
-  document.getElementById("socialshow").style.display = "block";
-  document.getElementById("socialhide").style.display = "none";
-}
-
-const roles = [
-  "Full-Stack Developer",
-  "Open-Source Tinkerer",
-  "Community Builder",
-  "Problem Solver",
-  "Student",
-];
-
-const changing = document.getElementById("changing");
-const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-if (changing) {
-  if (reducedMotion.matches) {
-    changing.textContent = roles[0];
-  } else {
-    let roleIndex = 0;
-    let charIndex = 0;
-    let deleting = false;
-
-    const type = () => {
-      const word = roles[roleIndex];
-      changing.textContent = word.slice(0, charIndex);
-
-      if (!deleting && charIndex < word.length) {
-        charIndex += 1;
-        window.setTimeout(type, 85);
-      } else if (!deleting) {
-        deleting = true;
-        window.setTimeout(type, 1600);
-      } else if (charIndex > 0) {
-        charIndex -= 1;
-        window.setTimeout(type, 40);
-      } else {
-        deleting = false;
-        roleIndex = (roleIndex + 1) % roles.length;
-        window.setTimeout(type, 350);
-      }
-    };
-
-    type();
-  }
-}
-
-const cards = [...document.querySelectorAll(".card")];
-const arrows = document.querySelectorAll(".arrow-left, .arrow-right");
-let currentCardIndex = 0;
-
-function showCard(index, scroll = true) {
-  cards.forEach((card) => card.removeAttribute("id"));
-  currentCardIndex = (index + cards.length) % cards.length;
-  cards[currentCardIndex].setAttribute("id", "active");
-  if (scroll) {
-    cards[currentCardIndex].scrollIntoView({
-      behavior: reducedMotion.matches ? "auto" : "smooth",
-      inline: "center",
-      block: "nearest",
-    });
-  }
-}
-
-function showNextCard() {
-  showCard(currentCardIndex + 1);
-}
-
-function showPreviousCard() {
-  showCard(currentCardIndex - 1);
-}
-
-if (cards.length) {
-  showCard(0, false);
-  arrows.forEach((arrow) => {
-    arrow.addEventListener("click", () => {
-      if (arrow.classList.contains("arrow-left")) showPreviousCard();
-      else showNextCard();
-    });
+if (navToggle && primaryNav) {
+  navToggle.addEventListener("click", () => {
+    setNavigation(navToggle.getAttribute("aria-expanded") !== "true");
   });
+
+  primaryNav.addEventListener("click", (event) => {
+    if (event.target.closest("a")) setNavigation(false);
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      setNavigation(false);
+      navToggle.focus();
+    }
+  });
+
+  document.addEventListener("click", (event) => {
+    if (header.classList.contains("nav-open") && !header.contains(event.target)) {
+      setNavigation(false);
+    }
+  });
+
+  const desktop = window.matchMedia("(min-width: 761px)");
+  desktop.addEventListener("change", (event) => {
+    if (event.matches) setNavigation(false);
+  });
+}
+
+const sectionLinks = [...document.querySelectorAll('.primary-nav a[href^="#"]')];
+const observedSections = sectionLinks
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+
+if ("IntersectionObserver" in window && observedSections.length) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      const visible = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+      if (!visible) return;
+
+      sectionLinks.forEach((link) => {
+        const isCurrent = link.getAttribute("href") === `#${visible.target.id}`;
+        link.classList.toggle("active", isCurrent);
+        if (isCurrent) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    },
+    { rootMargin: "-20% 0px -60% 0px", threshold: [0, 0.2, 0.5] },
+  );
+
+  observedSections.forEach((section) => observer.observe(section));
 }
 
 const year = document.getElementById("copyright-year");

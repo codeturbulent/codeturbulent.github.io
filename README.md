@@ -1,6 +1,6 @@
 # 💻 CodeTurbulent
 
-The personal website of **Himanshu Yadav (CodeTurbulent)**—restored to the original dark-blue design and updated with current projects and information.
+The personal website of **Himanshu Yadav (CodeTurbulent)**—a curated portfolio of product engineering work, open-source tools, experiments, and experience.
 
 **Live:** [codeturbulent.github.io](https://codeturbulent.github.io)  
 **Source:** [codeturbulent/codeturbulent.github.io](https://github.com/codeturbulent/codeturbulent.github.io)
@@ -24,7 +24,7 @@ Hey! I’m **Himanshu Yadav**, also known as **CodeTurbulent** online. I’m a f
 ## 🌐 Find Me Online
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-codeturbulent.github.io-080b09?style=for-the-badge&logo=githubpages&logoColor=white)](https://codeturbulent.github.io)
-[![Resume](https://img.shields.io/badge/Resume-PDF-6E56AF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://codeturbulent.github.io/contents/images/resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-6E56AF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://codeturbulent.github.io/resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/codeturbulent)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:codeturbulent@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/codeturbulent)
@@ -196,17 +196,19 @@ Security is not a separate hat for me—it changes how I design, debug, and eval
 
 ## 🗂️ About This Repository
 
-This is the source for my personal website. It currently uses the classic dark-blue Code Turbulent design, restored and updated with current information.
+This is the source for my personal website. It uses a custom dark interface, inline product illustrations, expandable engineering notes, and a complete project archive while preserving the Code Turbulent identity.
 
 ```text
 .
 ├── index.html
+├── resume.pdf              # Public résumé
 ├── contents/
 │   ├── style.css
 │   ├── script.js
 │   └── images/
-│       ├── logoicon/       # Navigation and brand icons
-│       ├── optimized/      # Resized WebP versions of the old screenshots
+│       ├── logoicon/       # Brand icons
+│       ├── optimized/      # Optimized brand and legacy project images
+│       ├── og-cover.png    # Social sharing preview
 │       └── ...             # Original project screenshots
 └── main.tex                # Résumé source
 ```
@@ -224,7 +226,8 @@ Open <http://127.0.0.1:4173>.
 ### Notes
 
 - Personal photos are intentionally not included.
-- The old project screenshots are kept because they belong to the original design; generated replacements are not used.
+- Featured project illustrations are built with HTML and CSS, keeping the page self-contained and sharp at any size.
+- The old project screenshots remain in the repository as part of the site’s history.
 - The site is plain HTML, CSS, and JavaScript, hosted on GitHub Pages.
 
 ---

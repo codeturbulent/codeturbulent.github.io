@@ -3,179 +3,398 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Code Turbulent</title>
-  <meta name="description" content="Code Turbulent is the personal website of Himanshu Yadav—projects, experiments, and useful things built for the web and open-source communities.">
+  <title>Himanshu Yadav — Full-Stack Product Engineer</title>
+  <meta name="description" content="Himanshu Yadav, aka Code Turbulent, is a full-stack product engineer building useful software across web, mobile, AI, and systems.">
+  <meta name="theme-color" content="#080d18">
+  <link rel="canonical" href="https://codeturbulent.github.io/">
   <link rel="shortcut icon" href="contents/images/logoicon/logo-color.png" type="image/x-icon">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://codeturbulent.github.io/">
+  <meta property="og:title" content="Himanshu Yadav — Full-Stack Product Engineer">
+  <meta property="og:description" content="Useful software, strange problems, and open-source tools built across web, mobile, AI, and systems.">
+  <meta property="og:image" content="https://codeturbulent.github.io/contents/images/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Himanshu Yadav — Full-Stack Product Engineer">
+  <meta name="twitter:description" content="Useful software, strange problems, and open-source tools built across web, mobile, AI, and systems.">
+  <meta name="twitter:image" content="https://codeturbulent.github.io/contents/images/og-cover.png">
+
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="contents/script.js" defer></script>
   <link rel="stylesheet" href="contents/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Himanshu Yadav",
+    "alternateName": "Code Turbulent",
+    "url": "https://codeturbulent.github.io/",
+    "jobTitle": "Full-Stack Product Engineer",
+    "email": "mailto:codeturbulent@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lucknow",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://github.com/codeturbulent",
+      "https://www.linkedin.com/in/codeturbulent",
+      "https://twitter.com/Yetri1740343"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header id="header">
-    <div id="logo"><img src="contents/images/optimized/logo-400.webp" alt="Code Turbulent" width="400" height="62"></div>
-    <div id="navigation">
-      <ul id="navcont" type="none">
-        <li class="navitem"><a href="#home" aria-label="Home"><img src="contents/images/logoicon/home.png" alt="" width="64" height="64"><span>Home</span></a></li>
-        <li class="navitem"><a href="#project" aria-label="Projects"><img src="contents/images/logoicon/projects.png" alt="" width="64" height="64"><span>Projects</span></a></li>
-        <li class="navitem"><a href="#about" aria-label="About"><img src="contents/images/logoicon/about.png" alt="" width="64" height="64"><span>About</span></a></li>
-      </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Code Turbulent, back to top">
+        <img src="contents/images/optimized/logo-400.webp" alt="" width="400" height="62">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span>Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-resume" href="resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
   </header>
 
-  <main>
-    <section id="home">
-      <img id="mainimg" src="contents/images/optimized/logo-color-400.webp" alt="Code Turbulent" width="400" height="400">
-      <div id="text">
-        <h1 id="welcomem">Welcome To <span>Code Turbulent</span></h1>
-        <div id="maintext">
-          <h1>I am a "</h1><span id="changing"></span><h1>"</h1>
-        </div>
-        <div class="second">
-          <p><b>Himanshu Yadav</b> aka <b>Code Turbulent</b>. He designs and codes simple, useful things—and loves what he does. Building for the web and open-source communities since <b>2021</b>.</p>
-        </div>
-      </div>
-    </section>
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="availability"><span class="status-dot" aria-hidden="true"></span> Open to full-time &amp; select freelance work</p>
+        <p class="hero-kicker">Himanshu Yadav <span aria-hidden="true">/</span> Code Turbulent</p>
+        <h1 id="hero-title">I turn complicated problems into <span>simple, useful software.</span></h1>
+        <p class="hero-lede">Full-stack product engineer building across web, mobile, AI, and systems. Previously the sole engineer for an AI reading startup; currently shipping open-source tools and studying Computer Science.</p>
 
-    <section id="about">
-      <h1>About <img src="contents/images/logoicon/about.png" alt="" width="64" height="64"></h1>
-      <div class="skillcont">
-        <div id="skills">
-          <h2>Skills</h2>
-          <div class="box"><div class="bar" style="width: 100%">JavaScript · Dart · Python · C# · C++ · Java · Shell</div></div>
-          <div class="box"><div class="bar" style="width: 100%">Flutter · Kotlin · HTML/CSS · WebRTC · Chrome Extensions</div></div>
-          <div class="box"><div class="bar" style="width: 100%">Node.js · Express · Firebase · AWS · Supabase · GitHub Actions</div></div>
-          <div class="box"><div class="bar" style="width: 100%">MySQL · MongoDB · SQLite · Linux · Git · Neovim</div></div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">View selected work <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="resume.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↗</span></a>
         </div>
-        <p>I build across web, mobile, and systems. I spent a year as the sole engineer for an AI reading startup, owning the app, backend, infrastructure, and release workflow. These days I’m focused on open-source tools, community projects, and learning in public. I’m also studying Computer Science at <b>BBAU Lucknow</b>, with graduation expected in <b>2028</b>.</p>
+
+        <ul class="hero-facts">
+          <li><strong>1 year</strong><span>Sole engineer at an AI startup</span></li>
+          <li><strong>Since 2021</strong><span>Learning by shipping</span></li>
+          <li><strong>Class of 2028</strong><span>B.Tech CS at BBAU</span></li>
+        </ul>
       </div>
 
-      <div id="aboutme">
-        <h1>Me</h1>
-        <div class="abmecont">
-          <div id="mecont">
-            <p><b>CodeTurbulent</b> is where I share the tools, experiments, and websites I build. I’m <b>Himanshu Yadav</b>, from <b>Farrukhabad</b> and currently based in <b>Lucknow</b>. I like useful software, weird bugs, and people who get excited about tiny details. Outside the editor, I explore security, CTFs, Linux, and automation. I speak <b>English</b>, <b>Hindi</b>, and <b>Japanese</b>. <a href="contents/images/resume.pdf" target="_blank" rel="noopener"><b>Click here to download my resume</b></a></p>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <div class="code-window">
+          <div class="window-bar">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>builder.js</span>
+            <span class="window-branch">main</span>
           </div>
-          <div id="meimg"><img src="contents/images/optimized/logo-color-400.webp" alt="Code Turbulent" width="400" height="400"></div>
+          <pre><code><span class="code-muted">// Currently in my editor</span>
+<span class="code-purple">const</span> engineer = {
+  name: <span class="code-green">"Code Turbulent"</span>,
+  focus: [<span class="code-green">"useful software"</span>,
+         <span class="code-green">"open source"</span>],
+  stack: <span class="code-green">"web · mobile · systems"</span>,
+  basedIn: <span class="code-green">"Lucknow, India"</span>,
+  ships: <span class="code-blue">true</span>
+};</code></pre>
+          <div class="code-window-footer">
+            <img src="contents/images/optimized/logo-color-400.webp" alt="" width="400" height="400">
+            <div><span>Current obsession</span><strong>Making complex tools feel obvious.</strong></div>
+          </div>
+        </div>
+        <div class="floating-note"><span aria-hidden="true">⌁</span> Design · Code · Ship · Repeat</div>
+      </div>
+    </section>
+
+    <section class="section container" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="section-number">01 <span>/</span> Selected work</p>
+        <h2 id="work-title">A few things I’ve built <em>end to end.</em></h2>
+        <p>Products, experiments, and the engineering decisions behind them. These three best represent how I like to build.</p>
+      </div>
+
+      <div class="featured-list">
+        <article class="featured-project" aria-labelledby="soren-title">
+          <div class="project-visual soren-visual" aria-hidden="true">
+            <div class="product-window soren-window">
+              <div class="product-topbar"><span>Soren</span><small>Operations workspace</small><i></i></div>
+              <div class="soren-layout">
+                <aside>
+                  <small>WORKSPACE</small>
+                  <span class="active"># product</span>
+                  <span># engineering</span>
+                  <span># decisions</span>
+                  <small>KNOWLEDGE</small>
+                  <span>Central wiki</span>
+                  <span>Sprint board</span>
+                </aside>
+                <div class="soren-chat">
+                  <span class="mock-label">ASK SOREN</span>
+                  <p>What changed in this sprint?</p>
+                  <div class="soren-answer"><i></i><span>Found <strong>8 updates</strong> across Notion, including 3 decisions and 5 completed tasks.</span></div>
+                  <div class="meeting-note">
+                    <small>MEETING NOTES · JUST NOW</small>
+                    <strong>Product sync</strong>
+                    <span>4 decisions &nbsp;·&nbsp; 7 action items</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>01</span><span>AI · Discord · Notion</span></div>
+            <h3 id="soren-title">Soren</h3>
+            <p class="project-summary">A stateful operations assistant that grounds answers in a team’s Notion workspace, executes tools, and turns voice conversations into structured meeting notes.</p>
+            <ul class="project-points">
+              <li>SQLite FTS5 retrieval with trigger-synchronized indexing.</li>
+              <li>Encrypted, per-server credentials and access-aware tools.</li>
+              <li>Speaker-attributed transcription for Hindi, English, and Hinglish.</li>
+            </ul>
+            <ul class="stack-list"><li>Node.js</li><li>SQLite</li><li>Discord.js</li><li>LLM APIs</li></ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/Omnori/Soren" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
+            </div>
+            <details class="engineering-notes">
+              <summary>Engineering notes <span aria-hidden="true">+</span></summary>
+              <div>
+                <p><strong>Problem.</strong> Team knowledge and decisions were split between long documents and fast-moving Discord conversations.</p>
+                <p><strong>Approach.</strong> A recursive Notion scanner builds a local search index, while multi-turn tools let Soren search, read, and update workspace context before answering.</p>
+                <p><strong>The hard parts.</strong> Resilient audio handling, tenant isolation, encrypted credentials, and making AI actions fail safely rather than silently.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="featured-project featured-project-reverse" aria-labelledby="webrift-title">
+          <div class="project-visual webrift-visual" aria-hidden="true">
+            <div class="phone-wrap">
+              <div class="phone">
+                <div class="phone-speaker"></div>
+                <div class="phone-header"><span>My spaces</span><i>＋</i></div>
+                <div class="profile-switch"><span class="active">Personal</span><span>Work</span></div>
+                <small class="phone-label">4 ISOLATED APPS</small>
+                <div class="app-grid">
+                  <span class="app-icon mail">M<small>Mail</small></span>
+                  <span class="app-icon docs">D<small>Docs</small></span>
+                  <span class="app-icon social">S<small>Social</small></span>
+                  <span class="app-icon music">N<small>Music</small></span>
+                </div>
+                <div class="isolation-card"><i>✓</i><span><strong>Separate profile</strong>Cookies · storage · cache</span></div>
+                <div class="phone-nav"><i></i><i></i><i></i></div>
+              </div>
+              <div class="floating-spec"><span>BIOMETRIC LOCK</span><strong>Private by default</strong></div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>02</span><span>Android · Kotlin · Privacy</span></div>
+            <h3 id="webrift-title">WebRift</h3>
+            <p class="project-summary">A Material 3 Android launcher that turns websites into focused apps—with independent identities, isolated storage, and controls for each site.</p>
+            <ul class="project-points">
+              <li>AndroidX WebKit profiles separate cookies, databases, cache, and service workers.</li>
+              <li>Biometric locks and granular WebView policies protect sensitive apps.</li>
+              <li>Desktop mode, custom scripts, tracker blocking, backups, and home-screen shortcuts.</li>
+            </ul>
+            <ul class="stack-list"><li>Kotlin</li><li>AndroidX WebKit</li><li>Material 3</li><li>GitHub Actions</li></ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/codeturbulent/WebRift/releases/latest" target="_blank" rel="noopener">Download APK <span aria-hidden="true">↗</span></a>
+              <a class="text-link text-link-muted" href="https://github.com/codeturbulent/WebRift" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
+            <details class="engineering-notes">
+              <summary>Engineering notes <span aria-hidden="true">+</span></summary>
+              <div>
+                <p><strong>Problem.</strong> Most web-app wrappers share one browser profile, so accounts and site data leak into each other.</p>
+                <p><strong>Approach.</strong> AndroidX WebKit profiles give every app its own Chromium storage environment, while native Android controls manage authentication and per-site behavior.</p>
+                <p><strong>The hard parts.</strong> OAuth popups, file uploads, camera/microphone permissions, external links, and preserving update compatibility all need explicit handling.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="featured-project" aria-labelledby="nori-title">
+          <div class="project-visual nori-visual" aria-hidden="true">
+            <div class="product-window camera-window">
+              <div class="product-topbar"><span>Nori V Cam</span><small>Virtual camera</small><i></i></div>
+              <div class="camera-preview">
+                <div class="preview-grid"></div>
+                <svg class="camera-person" viewBox="0 0 240 160" preserveAspectRatio="xMidYMax meet"><circle cx="120" cy="52" r="30"></circle><path d="M54 160c3-43 29-66 66-66s63 23 66 66z"></path></svg>
+                <span class="live-badge"><i></i> LOCAL PREVIEW</span>
+                <div class="lower-third"><small>BUILDING IN PUBLIC</small><strong>Code Turbulent</strong></div>
+              </div>
+              <div class="camera-controls">
+                <div><span>Lighting</span><i><b class="level-72"></b></i><small>72</small></div>
+                <div><span>Warmth</span><i><b class="level-46"></b></i><small>46</small></div>
+                <div class="filter-row"><span>Natural</span><span class="active">Daylight</span><span>Mono</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>03</span><span>Browser · WebRTC · Local ML</span></div>
+            <h3 id="nori-title">Nori V Cam</h3>
+            <p class="project-summary">A Manifest V3 virtual camera that brings framing, lighting, overlays, and person segmentation directly into browser-based calls—without a desktop driver.</p>
+            <ul class="project-points">
+              <li>WebCodecs processing with a visibility-resistant canvas fallback.</li>
+              <li>On-device MediaPipe segmentation with locally packaged ML assets.</li>
+              <li>Live color controls, text/image layers, and a cursor-aware ring light.</li>
+            </ul>
+            <ul class="stack-list"><li>JavaScript</li><li>WebRTC</li><li>WebCodecs</li><li>MediaPipe</li></ul>
+            <div class="project-links">
+              <a class="text-link" href="https://chromewebstore.google.com/detail/infinityvcam/kckmcaholkgphbbjcijcghjgciagndab" target="_blank" rel="noopener">Chrome Web Store <span aria-hidden="true">↗</span></a>
+              <a class="text-link text-link-muted" href="https://github.com/Omnori/Nori-V-Cam" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
+            <details class="engineering-notes">
+              <summary>Engineering notes <span aria-hidden="true">+</span></summary>
+              <div>
+                <p><strong>Problem.</strong> Browser cameras freeze in background tabs, while most polished virtual-camera tools require desktop software.</p>
+                <p><strong>Approach.</strong> A page-context media shim routes frames through WebCodecs or an offscreen canvas before returning a native-looking media track.</p>
+                <p><strong>The hard parts.</strong> Extension popup lifetimes, local ML packaging, color processing, and keeping the preview smooth without sending camera frames to a server.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-number">02 <span>/</span> Experience</p>
+          <h2 id="experience-title">I like owning the <em>whole problem.</em></h2>
+          <p>From product logic and interface to infrastructure, documentation, and release workflows.</p>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-item">
+            <div class="experience-date">Jun 2025 — Jul 2026</div>
+            <div class="experience-content">
+              <p class="experience-type">PROFESSIONAL EXPERIENCE</p>
+              <h3>Software Engineer <span>·</span> AI Reading Startup</h3>
+              <p>Sole engineer responsible for taking an agency-built product through production and beyond.</p>
+              <ul>
+                <li>Stabilized and shipped a Flutter application; built Node.js, Express, and WebSocket services.</li>
+                <li>Integrated document search and user-intent classification into AI workflows.</li>
+                <li>Owned AWS infrastructure, Firebase services, GitHub Actions deployments, and the marketing site.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-date">2025 — Present</div>
+            <div class="experience-content">
+              <p class="experience-type">INDEPENDENT PRODUCT LAB</p>
+              <h3>Builder <span>·</span> Omnori</h3>
+              <p>Building focused, open-source tools across browser, desktop, Android, and Discord.</p>
+              <ul>
+                <li>Own the path from product logic and interface to packaging, documentation, and distribution.</li>
+                <li>Current projects include Soren, Nori V Cam, PomoInfinity, Dark Moon, and Nori Scraps Images.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-date">2021 — Present</div>
+            <div class="experience-content">
+              <p class="experience-type">INDEPENDENT WORK</p>
+              <h3>Builder &amp; Freelancer</h3>
+              <p>Started with HTML, CSS, and JavaScript; kept expanding by shipping small tools and taking systems apart.</p>
+              <ul>
+                <li>Built websites and operational tools for schools, NGOs, events, and local businesses.</li>
+                <li>Explored Linux, automation, security research, CTFs, and authorized low-level device work.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="education-card">
+          <span class="education-icon" aria-hidden="true">⌑</span>
+          <div><p class="experience-type">EDUCATION</p><h3>B.Tech in Computer Science</h3><p>Babasaheb Bhimrao Ambedkar University, Lucknow</p></div>
+          <span class="education-date">2024 — Expected Jul 2028</span>
         </div>
       </div>
     </section>
 
-    <section id="project">
-      <h1 id="projects">Projects <img src="contents/images/logoicon/projects.png" alt="" width="64" height="64"></h1>
-      <div id="card-cont">
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="Soren" width="400" height="400"></div></div>
-          <div class="context"><h2>Soren</h2><h3>A Discord and Notion assistant that reads the docs, finds answers, and writes meeting notes.</h3><a href="https://github.com/Omnori/Soren" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="WebRift" width="400" height="400"></div></div>
-          <div class="context"><h2>WebRift</h2><h3>Android web apps with isolated storage, biometric locks, and per-site controls.</h3><a href="https://github.com/codeturbulent/WebRift" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="Nori Cam" width="400" height="400"></div></div>
-          <div class="context"><h2>Nori Cam</h2><h3>A browser-based virtual camera with local video processing, overlays, and lighting controls.</h3><a href="https://github.com/Omnori/Nori-V-Cam" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="CSV to Playlist" width="400" height="400"></div></div>
-          <div class="context"><h2>CSV to Playlist</h2><h3>Turn exported track lists into YouTube playlists with match scoring and OAuth.</h3><a href="https://codeturbulent.github.io/Csvtoplaylist/" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="Libmanagement" width="400" height="400"></div></div>
-          <div class="context"><h2>Libmanagement</h2><h3>Study-hub operations for students, seats, shifts, billing, and receipts.</h3><a href="https://github.com/Omnori/Libmanagement" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="PomoInfinity" width="400" height="400"></div></div>
-          <div class="context"><h2>PomoInfinity</h2><h3>A persistent Pomodoro timer with queued work/break cycles and local stats.</h3><a href="https://github.com/Omnori/PomoInfinity" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="Dark Moon" width="400" height="400"></div></div>
-          <div class="context"><h2>Dark Moon</h2><h3>Cross-platform monitor brightness and contrast control over DDC/CI.</h3><a href="https://github.com/Omnori/Dark-moon" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="QR Engine" width="400" height="400"></div></div>
-          <div class="context"><h2>QR Engine</h2><h3>Generate styled QR codes, embed them, and scan with a camera or images.</h3><a href="https://codeturbulent.github.io/QR/" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="Nori Scraps Images" width="400" height="400"></div></div>
-          <div class="context"><h2>Nori Scraps Images</h2><h3>Extract, filter, and copy product image URLs from storefront pages.</h3><a href="https://github.com/Omnori/Nori-Scraps-image" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="system24-web" width="400" height="400"></div></div>
-          <div class="context"><h2>system24-web</h2><h3>TUI-inspired themes for Discord, Instagram, and YouTube.</h3><a href="https://github.com/codeturbulent/system24-web" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="Shell Scripts" width="400" height="400"></div></div>
-          <div class="context"><h2>Shell Scripts</h2><h3>Development setup and automation utilities for Linux and friends.</h3><a href="https://github.com/codeturbulent/sh" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="Imperial Feasta" width="400" height="400"></div></div>
-          <div class="context"><h2>Imperial Feasta</h2><h3>Event registration, PhonePe payments, and QR tickets.</h3><a href="https://github.com/codeturbulent/Imperial-feasta" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/Sweta Public School.webp" alt="Sweta Public School website" width="600" height="308"></div></div>
-          <div class="context"><h2>Sweta Public School</h2><h3>A school website with announcements, a gallery, and a lot of early lessons.</h3><a href="https://codeturbulent.github.io/swetapublicschool/" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/Go With Marine Home.webp" alt="Go With Marine website" width="600" height="308"></div></div>
-          <div class="context"><h2>Go With Marine</h2><h3>A discontinued maritime-learning portal, kept as an archive.</h3><a href="https://codeturbulent.github.io/Go-with-marine/" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/Screenshot 2025-03-15 at 21-47-39 LilBud Lil Bud With You.webp" alt="Lilbud website" width="600" height="308"></div></div>
-          <div class="context"><h2>Lilbud</h2><h3>A QR-based lost-and-found product concept.</h3><a href="https://codeturbulent.github.io/Lilbud/" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/Lotus Non Government Org.webp" alt="Lotus NGO website" width="600" height="308"></div></div>
-          <div class="context"><h2>Lotus NGO</h2><h3>A non-profit website with mission, team, and contact paths.</h3><a href="https://codeturbulent.github.io/freelance-projects/ngo/" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/Leads Mastery Home.webp" alt="Leads Mastery website" width="600" height="308"></div></div>
-          <div class="context"><h2>Leads Mastery</h2><h3>A small agency site built around lead generation.</h3><a href="https://codeturbulent.github.io/freelance-projects/LeadsMastery.rf.gd/" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/Portfolio Website of Sachin.webp" alt="Client portfolio website" width="600" height="307"></div></div>
-          <div class="context"><h2>Client Portfolio Sites</h2><h3>Personal portfolio websites for individual clients.</h3><a href="https://github.com/codeturbulent/freelance-projects" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="Railway Management System" width="400" height="400"></div></div>
-          <div class="context"><h2>Railway RMS</h2><h3>Normalized database design, verified SQL, and a PHP portal.</h3><a href="https://github.com/codeturbulent/railway-management-system" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/logo-color-400.webp" alt="Acer One 8 Research" width="400" height="400"></div></div>
-          <div class="context"><h2>Acer One 8 Research</h2><h3>Authorized firmware and recovery research on a MediaTek tablet.</h3><a href="https://github.com/codeturbulent/Acerone8_" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/8numbers.webp" alt="Search Lab" width="600" height="269"></div></div>
-          <div class="context"><h2>Search Lab</h2><h3>An A* puzzle solver and a separate BFS maze visualizer.</h3><a href="https://github.com/codeturbulent/Solver-Porject" target="_blank" rel="noopener">View Page</a></div>
-        </div>
-        <div class="card">
-          <div class="imgb"><div><img src="contents/images/optimized/Calculator.webp" alt="Early web experiments" width="600" height="308"></div></div>
-          <div class="context"><h2>Early Web Experiments</h2><h3>Small projects from when I was learning HTML, CSS, and JavaScript.</h3><a href="https://github.com/codeturbulent/basic-projects" target="_blank" rel="noopener">View Page</a></div>
+    <section class="section container about-grid" id="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <p class="section-number">03 <span>/</span> About</p>
+        <h2 id="about-title">Useful software.<br>Weird bugs. <em>Tiny details.</em></h2>
+        <p>I’m Himanshu, from Farrukhabad and currently based in Lucknow. Code Turbulent is where I share the tools, experiments, and websites I build.</p>
+        <p>I like understanding systems below the UI, making the smallest useful version real, and leaving the code clearer than I found it. Outside the editor, I explore security, CTFs, Linux, and automation.</p>
+        <p class="personal-note">I speak English, Hindi, and Japanese—with varying levels of confidence.</p>
+      </div>
+      <div class="stack-panel">
+        <div class="stack-panel-header"><span>MY WORKING STACK</span><small>Always evolving</small></div>
+        <div class="stack-group"><h3>Languages</h3><ul><li>JavaScript</li><li>Dart</li><li>Python</li><li>Kotlin</li><li>C#</li><li>C++</li><li>Java</li><li>Shell</li></ul></div>
+        <div class="stack-group"><h3>Product &amp; interface</h3><ul><li>Flutter</li><li>HTML/CSS</li><li>WebRTC</li><li>Chrome Extensions</li><li>Material 3</li></ul></div>
+        <div class="stack-group"><h3>Backend &amp; delivery</h3><ul><li>Node.js</li><li>Express</li><li>Firebase</li><li>AWS</li><li>Supabase</li><li>GitHub Actions</li></ul></div>
+        <div class="stack-group"><h3>Data &amp; tools</h3><ul><li>MySQL</li><li>MongoDB</li><li>SQLite</li><li>Linux</li><li>Git</li><li>Neovim</li></ul></div>
+      </div>
+    </section>
+
+    <section class="section container archive-section" aria-labelledby="archive-title">
+      <div class="section-heading section-heading-row">
+        <div><p class="section-number">04 <span>/</span> More projects</p><h2 id="archive-title">More tools from the workbench.</h2></div>
+        <a class="text-link" href="https://github.com/codeturbulent?tab=repositories" target="_blank" rel="noopener">Browse GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="archive-grid">
+        <a class="archive-card" href="https://codeturbulent.github.io/Csvtoplaylist/" target="_blank" rel="noopener"><div class="archive-card-top"><span>WEB APP · OAUTH</span><span aria-hidden="true">↗</span></div><h3>CSV to Playlist</h3><p>Turn exported track lists into YouTube playlists with explainable match scoring and previews.</p><small>JavaScript · YouTube API · OAuth 2.0</small></a>
+        <a class="archive-card" href="https://github.com/Omnori/Libmanagement" target="_blank" rel="noopener"><div class="archive-card-top"><span>OPERATIONS · FULL-STACK</span><span aria-hidden="true">↗</span></div><h3>Libmanagement</h3><p>Study-hub operations for students, seats, shifts, billing cycles, receipts, and notices.</p><small>Node.js · Express · EJS · Firestore</small></a>
+        <a class="archive-card" href="https://github.com/Omnori/PomoInfinity" target="_blank" rel="noopener"><div class="archive-card-top"><span>BROWSER EXTENSION</span><span aria-hidden="true">↗</span></div><h3>PomoInfinity</h3><p>A persistent focus timer with queued work/break cycles, notifications, and local stats.</p><small>JavaScript · Manifest V3</small></a>
+        <a class="archive-card" href="https://github.com/Omnori/Dark-moon" target="_blank" rel="noopener"><div class="archive-card-top"><span>DESKTOP · SYSTEMS</span><span aria-hidden="true">↗</span></div><h3>Dark Moon</h3><p>Cross-platform monitor brightness and contrast control over DDC/CI.</p><small>C# · Avalonia · .NET</small></a>
+        <a class="archive-card" href="https://codeturbulent.github.io/QR/" target="_blank" rel="noopener"><div class="archive-card-top"><span>WEB APP · CANVAS</span><span aria-hidden="true">↗</span></div><h3>QR Engine</h3><p>Generate styled QR codes, embed them with URLs, and scan using a camera or images.</p><small>JavaScript · Canvas · QR</small></a>
+        <a class="archive-card" href="https://github.com/Omnori/Nori-Scraps-image" target="_blank" rel="noopener"><div class="archive-card-top"><span>CHROMIUM EXTENSION</span><span aria-hidden="true">↗</span></div><h3>Nori Scraps Images</h3><p>Extract, filter, preview, and copy product image URLs from storefront pages.</p><small>JavaScript · Chrome APIs</small></a>
+      </div>
+
+      <div class="client-archive">
+        <h3>Client work, research &amp; early experiments</h3>
+        <div class="client-list">
+          <a href="https://github.com/codeturbulent/system24-web" target="_blank" rel="noopener"><span>system24-web</span><small>TUI-inspired themes for Discord, Instagram, and YouTube</small><i aria-hidden="true">↗</i></a>
+          <a href="https://github.com/codeturbulent/sh" target="_blank" rel="noopener"><span>Shell Scripts</span><small>Linux setup and development automation utilities</small><i aria-hidden="true">↗</i></a>
+          <a href="https://github.com/codeturbulent/Imperial-feasta" target="_blank" rel="noopener"><span>Imperial Feasta</span><small>Event registration, PhonePe payments, and QR tickets</small><i aria-hidden="true">↗</i></a>
+          <a href="https://github.com/codeturbulent/railway-management-system" target="_blank" rel="noopener"><span>Railway RMS</span><small>Normalized database design, verified SQL, and a PHP portal</small><i aria-hidden="true">↗</i></a>
+          <a href="https://github.com/codeturbulent/Acerone8_" target="_blank" rel="noopener"><span>Acer One 8 Research</span><small>Authorized firmware and recovery research on a MediaTek tablet</small><i aria-hidden="true">↗</i></a>
+          <a href="https://github.com/codeturbulent/Solver-Porject" target="_blank" rel="noopener"><span>Search Lab</span><small>An A* puzzle solver and a BFS maze visualizer</small><i aria-hidden="true">↗</i></a>
+          <a href="https://codeturbulent.github.io/swetapublicschool/" target="_blank" rel="noopener"><span>Sweta Public School</span><small>School website with announcements and a gallery</small><i aria-hidden="true">↗</i></a>
+          <a href="https://codeturbulent.github.io/Go-with-marine/" target="_blank" rel="noopener"><span>Go With Marine</span><small>Archived maritime-learning portal</small><i aria-hidden="true">↗</i></a>
+          <a href="https://codeturbulent.github.io/Lilbud/" target="_blank" rel="noopener"><span>Lilbud</span><small>QR-based lost-and-found product concept</small><i aria-hidden="true">↗</i></a>
+          <a href="https://codeturbulent.github.io/freelance-projects/ngo/" target="_blank" rel="noopener"><span>Lotus NGO</span><small>Non-profit website with mission, team, and contact paths</small><i aria-hidden="true">↗</i></a>
+          <a href="https://codeturbulent.github.io/freelance-projects/LeadsMastery.rf.gd/" target="_blank" rel="noopener"><span>Leads Mastery</span><small>Small agency site built around lead generation</small><i aria-hidden="true">↗</i></a>
+          <a href="https://github.com/codeturbulent/freelance-projects" target="_blank" rel="noopener"><span>Client Portfolio Sites</span><small>Personal portfolio websites for individual clients</small><i aria-hidden="true">↗</i></a>
+          <a href="https://github.com/codeturbulent/basic-projects" target="_blank" rel="noopener"><span>Early Web Experiments</span><small>Small projects from learning HTML, CSS, and JavaScript</small><i aria-hidden="true">↗</i></a>
         </div>
       </div>
-      <div id="dots">
-        <button class="arrow-left" type="button" aria-label="Previous projects">&#60;</button>
-        <button class="arrow-right" type="button" aria-label="Next projects">&#62;</button>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <p class="section-number">05 <span>/</span> Contact</p>
+        <h2 id="contact-title">Have something complicated?<br><em>Let’s make it feel simple.</em></h2>
+        <p>I’m open to full-time roles, select freelance projects, and open-source collaborations. If you’re building something useful—or something strange that might become useful—send me a message.</p>
+        <a class="button button-primary contact-button" href="mailto:codeturbulent@gmail.com">codeturbulent@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-links">
+          <a href="https://github.com/codeturbulent" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/codeturbulent" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://discord.gg/codeturbulent" target="_blank" rel="noopener">Discord <span aria-hidden="true">↗</span></a>
+          <a href="resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <img src="contents/images/optimized/logo-400.webp" height="35" alt="Code Turbulent" width="226" height="35">
-    <div>
-      <p>Copyright © <span id="copyright-year">2026</span> Code Turbulent</p>
-      <p>Developed By: Himanshu Yadav AKA Code Turbulent</p>
+  <footer class="site-footer">
+    <div class="container">
+      <a class="footer-brand" href="#home"><img src="contents/images/optimized/logo-400.webp" alt="Code Turbulent" width="400" height="62"></a>
+      <p>Designed &amp; built by Himanshu Yadav.</p>
+      <p>© <span id="copyright-year">2026</span> Code Turbulent <span aria-hidden="true">·</span> <a href="#home">Back to top ↑</a></p>
     </div>
   </footer>
-
-  <div id="social">
-    <button id="socialshow" type="button" onclick="showsocial()" aria-label="Show social links"><img src="contents/images/logoicon/social.png" alt="" width="64" height="64"></button>
-    <button id="socialhide" type="button" style="display: none;" onclick="hidesocial()" aria-label="Hide social links"><img src="contents/images/logoicon/close.png" alt="" width="64" height="64"></button>
-    <div id="inner">
-      <a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=100093226451987"><img src="contents/images/logoicon/facebook.png" alt="Facebook" class="imgs" width="64" height="64"></a>
-      <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/Codeturbulent"><img src="contents/images/logoicon/linkedin.png" alt="LinkedIn" class="imgs" width="64" height="64"></a>
-      <a target="_blank" rel="noopener" href="https://www.instagram.com/codeturbulent/"><img src="contents/images/logoicon/instagram.png" alt="Instagram" class="imgs" width="64" height="64"></a>
-      <a target="_blank" rel="noopener" href="https://www.twitter.com/Yetri1740343"><img src="contents/images/logoicon/twitter.png" alt="Twitter" class="imgs" width="64" height="64"></a>
-    </div>
-  </div>
-
-  <script src="contents/script.js"></script>
 </body>
 </html>
