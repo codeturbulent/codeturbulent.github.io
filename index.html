@@ -9,7 +9,7 @@
       content="Himanshu Yadav is a full-stack product engineer making complicated things feel obvious across mobile, web, cloud, and security."
     />
     <meta name="author" content="Himanshu Yadav" />
-    <meta name="theme-color" content="#f3f0e9" />
+    <meta name="theme-color" content="#f3f0e9" id="theme-color" />
     <meta
       name="google-site-verification"
       content="BLYIC7nz-VHRdgMrYoKztwkuNGUgEsK3SU_A-vuIV84"
@@ -55,11 +55,20 @@
         href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
         rel="stylesheet"
     /></noscript>
-    <link rel="stylesheet" href="assets/css/style.css" />
-
     <script>
       document.documentElement.classList.add("js");
+      try {
+        const savedTheme = localStorage.getItem("portfolio-theme");
+        document.documentElement.dataset.theme =
+          savedTheme ||
+          (window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
+      } catch {
+        document.documentElement.dataset.theme = "light";
+      }
     </script>
+    <link rel="stylesheet" href="assets/css/style.css" />
     <script defer src="assets/js/script.js"></script>
     <script type="application/ld+json">
       {
@@ -107,9 +116,21 @@
         <a href="#experience">Experience</a>
         <a href="#about">About</a>
       </nav>
-      <a class="header-contact" href="mailto:codeturbulent@gmail.com"
-        >Let’s talk <span aria-hidden="true">↗</span></a
-      >
+      <div class="header-actions">
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="Switch to dark theme"
+        >
+          <span id="theme-label">Dark</span
+          ><span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <a class="header-contact" href="mailto:codeturbulent@gmail.com"
+          >Let’s talk <span aria-hidden="true">↗</span></a
+        >
+      </div>
     </header>
 
     <main id="main-content">
@@ -125,7 +146,8 @@
         <div class="hero-heading reveal">
           <p class="eyebrow">Himanshu Yadav / CodeTurbulent</p>
           <h1 id="hero-title">
-            I make complicated<br />things feel <em>obvious.</em>
+            I make complicated<br />
+            things feel <em>obvious.</em>
           </h1>
         </div>
 
@@ -164,13 +186,13 @@
               <path
                 d="M24 154C85 24 139 261 202 120s91-154 151-42 63 165 137 55 105-147 165-38 54 133 126 36 103-121 156-25 53 147 121 38 100-100 118-18"
                 fill="none"
-                stroke="#7357c8"
+                stroke="var(--lavender)"
                 stroke-width="3"
                 stroke-linecap="round"
                 stroke-dasharray="4 18"
               />
-              <circle cx="24" cy="154" r="6" fill="#7357c8" />
-              <circle cx="1156" cy="187" r="6" fill="#7357c8" />
+              <circle cx="24" cy="154" r="6" fill="var(--lavender)" />
+              <circle cx="1156" cy="187" r="6" fill="var(--lavender)" />
             </svg>
             <svg
               class="clarity-order"
@@ -184,7 +206,7 @@
                   d="M100 30v190M320 30v190M540 30v190M760 30v190M980 30v190"
                 />
               </g>
-              <g fill="#7357c8">
+              <g fill="var(--lavender)">
                 <rect x="88" y="48" width="24" height="24" />
                 <rect x="308" y="118" width="24" height="24" />
                 <rect x="528" y="48" width="24" height="24" />
@@ -194,7 +216,7 @@
               <path
                 d="M100 60h220v70h220V60h220v140h220v-70h180"
                 fill="none"
-                stroke="#7357c8"
+                stroke="var(--lavender)"
                 stroke-width="3"
               />
             </svg>
@@ -211,39 +233,10 @@
         <header class="section-heading reveal">
           <span class="section-label">01 / SELECTED WORK</span>
           <h2 id="work-title">From “hmm” to <em>shipped.</em></h2>
-          <p>Four projects. No, I couldn’t choose just three.</p>
+          <p>Three projects, chosen for range rather than volume.</p>
         </header>
 
         <article class="project reveal">
-          <div class="project-visual">
-            <img
-              src="assets/images/work/jiva.svg"
-              width="1200"
-              height="900"
-              loading="lazy"
-              alt="Editorial illustration of the Jiva reading app and its connected services"
-            />
-          </div>
-          <div class="project-info">
-            <span class="project-number">01 / JIVA</span>
-            <h3>An AI reading app,<br />owned end to end.</h3>
-            <p>
-              Sole engineer across Flutter, real-time services, AI search, and
-              AWS.
-            </p>
-            <span class="project-stack"
-              >Flutter · Node.js · WebSockets · AWS</span
-            >
-            <a class="text-link" href="#experience"
-              >Inside the work <span aria-hidden="true">↓</span></a
-            >
-            <span class="project-note"
-              >Private codebase. The stories are public.</span
-            >
-          </div>
-        </article>
-
-        <article class="project project-reverse reveal">
           <div class="project-visual">
             <img
               src="assets/images/work/soren.svg"
@@ -254,8 +247,11 @@
             />
           </div>
           <div class="project-info">
-            <span class="project-number">02 / SOREN</span>
-            <h3>A workspace that<br />can talk back.</h3>
+            <span class="project-number">01 / SOREN</span>
+            <h3>
+              A workspace that<br />
+              can talk back.
+            </h3>
             <p>
               Discord and Notion, with retrieval, encrypted credentials, and
               meeting notes.
@@ -273,7 +269,7 @@
           </div>
         </article>
 
-        <article class="project reveal">
+        <article class="project project-reverse reveal">
           <div class="project-visual">
             <img
               src="assets/images/work/webrift.svg"
@@ -284,8 +280,11 @@
             />
           </div>
           <div class="project-info">
-            <span class="project-number">03 / WEBRIFT</span>
-            <h3>Every web app in<br />its own dimension.</h3>
+            <span class="project-number">02 / WEBRIFT</span>
+            <h3>
+              Every web app in<br />
+              its own dimension.
+            </h3>
             <p>
               Android web apps with separate storage, biometric locks, and fewer
               identity crises.
@@ -323,8 +322,11 @@
             />
           </div>
           <div class="project-info">
-            <span class="project-number">04 / NORI CAM</span>
-            <h3>Your camera,<br />minus the boring part.</h3>
+            <span class="project-number">03 / NORI CAM</span>
+            <h3>
+              Your camera,<br />
+              minus the boring part.
+            </h3>
             <p>
               A browser-based virtual camera with local video processing and a
               healthy dislike of unnecessary drivers.
@@ -588,7 +590,8 @@
         <header class="section-heading reveal">
           <span class="section-label">02 / EARLY CLIENT WORK</span>
           <h2 id="client-title">
-            Before I knew what<br />a <em>design system</em> was.
+            Before I knew what<br />
+            a <em>design system</em> was.
           </h2>
         </header>
         <div class="client-grid">
@@ -648,17 +651,16 @@
         <header class="section-heading reveal">
           <span class="section-label">03 / EXPERIENCE</span>
           <h2 id="experience-title">
-            One year as the only engineer.<br /><em
-              >A few more years of figuring things out.</em
-            >
+            One year as the only engineer.<br />
+            <em>A few more years of figuring things out.</em>
           </h2>
         </header>
 
         <div class="experience-list">
           <article class="experience-row reveal">
             <span class="experience-date">2025—26</span>
-            <h3>Jiva</h3>
-            <p>Sole engineer for an AI reading platform.</p>
+            <h3>Product engineering</h3>
+            <p>Sole engineer for an AI reading startup.</p>
             <span class="experience-detail"
               >Flutter · Node.js · Firebase · AWS · CI/CD</span
             >
@@ -717,7 +719,8 @@
         <div class="about-copy reveal">
           <span class="section-label">04 / ABOUT</span>
           <h2 id="about-title">
-            Curious by default.<br /><em>Careful by choice.</em>
+            Curious by default.<br />
+            <em>Careful by choice.</em>
           </h2>
           <p class="about-lead">
             I’m an analytical, occasionally chaotic builder who likes clean
@@ -748,7 +751,8 @@
       >
         <span class="section-label reveal">05 / CONTACT</span>
         <h2 class="reveal" id="contact-title">
-          Have something complicated?<br /><em>I’ll make it feel simple.</em>
+          Have something complicated?<br />
+          <em>I’ll make it feel simple.</em>
         </h2>
         <a class="contact-email reveal" href="mailto:codeturbulent@gmail.com"
           >codeturbulent@gmail.com <span aria-hidden="true">↗</span></a

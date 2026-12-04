@@ -9,7 +9,8 @@ A personal portfolio about making complicated things feel obvious.
 **Clarity, with a little chaos.** An editorial, visual-first portfolio with warm paper tones, expressive serif/sans typography, restrained lavender accents, and dry microcopy.
 
 - No framework, template, tracker, cookie banner, or runtime API dependency
-- Four substantial project stories with custom flat illustrations
+- A warm editorial light theme and a System24-inspired TUI dark theme, with saved preference and system-theme support
+- Three substantial project stories with custom flat illustrations
 - A native, collapsible archive for the wider body of work
 - A small “mess → system” interaction; no decorative animation for its own sake
 - Responsive layouts, semantic HTML, keyboard focus, reduced-motion support, and no-JS fallbacks
@@ -57,7 +58,7 @@ Open <http://127.0.0.1:4173>.
 
 ## Updating content
 
-- **Featured work:** edit the four `.project` articles in `index.html`.
+- **Featured work:** edit the three `.project` articles in `index.html`.
 - **Archive:** add or remove rows in `.archive-list`; update the visible count in `.archive-count`.
 - **Experience:** edit the four `.experience-row` entries.
 - **Project art:** create a flat, consistent SVG in `assets/images/work/` and update the corresponding image `src`, dimensions, and alt text.
