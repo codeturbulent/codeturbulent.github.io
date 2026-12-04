@@ -1,12 +1,12 @@
 {
   "name": "Himanshu Yadav — CodeTurbulent",
   "short_name": "CodeTurbulent",
-  "description": "Full-stack product engineering, projects, and security research by Himanshu Yadav.",
+  "description": "Full-stack product engineering by Himanshu Yadav: complicated things, made to feel obvious.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#080b09",
-  "theme_color": "#080b09",
+  "background_color": "#f3f0e9",
+  "theme_color": "#f3f0e9",
   "icons": [
     {
       "src": "assets/images/optimized/logo-color.webp",

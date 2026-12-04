@@ -1,53 +1,53 @@
-# CodeTurbulent — Portfolio
+# Himanshu Yadav — Portfolio
 
-The personal portfolio of **Himanshu Yadav**: full-stack product engineer, independent builder, and security-minded tinkerer.
+A personal portfolio about making complicated things feel obvious.
 
 **Live:** [codeturbulent.github.io](https://codeturbulent.github.io)
 
-## Concept
+## Design idea
 
-**Turbulent Systems** is a dependency-free, responsive portfolio built around a simple idea: good engineering turns turbulence into useful, understandable systems.
+**Clarity, with a little chaos.** An editorial, visual-first portfolio with warm paper tones, expressive serif/sans typography, restrained lavender accents, and dry microcopy.
 
-- Interactive, pointer-reactive flow-field canvas with reduced-motion support
-- Six visual project features and a progressively disclosed, filterable project index
-- Accurate experience narrative: building since 2021, with one year of professional startup ownership
-- Keyboard quick navigation (`⌘/Ctrl + K` or `/`)
-- Responsive layouts, semantic HTML, visible focus states, and accessible dialogs/navigation
+- No framework, template, tracker, cookie banner, or runtime API dependency
+- Four substantial project stories with custom flat illustrations
+- A native, collapsible archive for the wider body of work
+- A small “mess → system” interaction; no decorative animation for its own sake
+- Responsive layouts, semantic HTML, keyboard focus, reduced-motion support, and no-JS fallbacks
 - SEO metadata, structured data, Open Graph art, sitemap, robots file, and a custom 404
-- No framework, package install, tracking, cookies, or runtime API dependency
 
 ## Stack
 
-- Semantic HTML5
-- Modern CSS: custom properties, grid, container-friendly responsive rules, reduced-motion queries
-- Vanilla JavaScript: Canvas 2D, IntersectionObserver, dialog, and History-safe anchor navigation
-- GitHub Pages for hosting and deployment
+- Semantic HTML5 and native `<details>` disclosure
+- Modern CSS with custom properties and grid
+- A small amount of vanilla JavaScript for reveals, the year, and the clarity interaction
+- Hand-authored SVG project illustrations
+- GitHub Pages
 
 ## Run locally
 
-Any static file server works. For example:
+There is no build step:
 
 ```bash
 python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-Open <http://127.0.0.1:4173>. There is no build step.
+Open <http://127.0.0.1:4173>.
 
-## Project structure
+## Structure
 
 ```text
 .
-├── index.html                 # Portfolio content and structured data
-├── 404.html                   # GitHub Pages not-found page
+├── index.html                 # Content, project stories, archive, metadata
+├── 404.html                   # Custom not-found page
 ├── assets/
-│   ├── css/style.css          # Design system, layouts, project art, responsive rules
-│   ├── js/script.js           # Navigation, filtering, dialog, clock, flow field
-│   ├── docs/resume.pdf        # Canonical public résumé
+│   ├── css/style.css          # Editorial design system and responsive layouts
+│   ├── js/script.js           # Progressive enhancements only
+│   ├── docs/resume.pdf        # Public résumé
 │   └── images/
-│       ├── me/                # Original portrait assets (preserved)
-│       ├── projects/          # Original client/project imagery (preserved)
-│       └── optimized/         # WebP portraits and Open Graph cover
-├── Himanshu 08_2026.pdf       # Source copy of the current résumé
+│       ├── work/              # SVG project illustrations + Open Graph cover
+│       ├── optimized/         # WebP portraits and client screenshots
+│       ├── me/                # Original portrait assets
+│       └── projects/          # Original client screenshots
 ├── main.tex                   # Résumé source
 ├── site.webmanifest
 ├── robots.txt
@@ -57,26 +57,24 @@ Open <http://127.0.0.1:4173>. There is no build step.
 
 ## Updating content
 
-- **Featured projects:** edit the `.featured-grid` section in `index.html`.
-- **Project index:** edit rows in `#project-index`; set `data-kind` to `product`, `systems`, `client`, or `experiment`.
-- **Experience and skills:** edit the matching section in `index.html`.
-- **Résumé:** replace both `Himanshu 08_2026.pdf` and `assets/docs/resume.pdf` with the same canonical file.
-- **Portrait:** add a new source image, generate a WebP in `assets/images/optimized/`, then update the hero `<picture>` element with width and height.
+- **Featured work:** edit the four `.project` articles in `index.html`.
+- **Archive:** add or remove rows in `.archive-list`; update the visible count in `.archive-count`.
+- **Experience:** edit the four `.experience-row` entries.
+- **Project art:** create a flat, consistent SVG in `assets/images/work/` and update the corresponding image `src`, dimensions, and alt text.
+- **Résumé:** replace `assets/docs/resume.pdf` and keep `main.tex` in sync when practical.
 - **Colors/type:** update the custom properties at the top of `assets/css/style.css`.
 
-Keep claims specific and verifiable. Do not add private source links or confidential client material.
+Keep the copy concise and specific. Prefer a strong visual or a precise sentence over another card, badge, or paragraph.
 
-## Deployment
-
-This repository is the GitHub Pages user site for `codeturbulent`. Pushing the production branch publishes the static files at the repository root. Existing project Pages sites such as `/QR/`, `/Lilbud/`, and `/swetapublicschool/` live in their own repositories and are linked from the portfolio; they are not replaced by this root-site redesign.
-
-Before publishing:
+## Validation
 
 ```bash
 node --check assets/js/script.js
 npx --yes prettier@3.6.2 --check index.html 404.html assets/css/style.css assets/js/script.js
 npx --yes html-validate@7.18.0 index.html 404.html
 ```
+
+This repository is the GitHub Pages user site for `codeturbulent`. Existing project Pages sites such as `/QR/`, `/Lilbud/`, and `/swetapublicschool/` remain in their own repositories and are linked from the archive.
 
 ## Contact
 
