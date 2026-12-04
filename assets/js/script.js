@@ -20,7 +20,7 @@
     );
     if (themeLabel) themeLabel.textContent = dark ? "Light" : "Dark";
     if (themeIcon) themeIcon.textContent = dark ? "☀" : "☾";
-    if (themeColor) themeColor.content = dark ? "#121311" : "#f7f7f2";
+    if (themeColor) themeColor.content = dark ? "#2b2d31" : "#f4f7fb";
 
     if (persist) {
       try {

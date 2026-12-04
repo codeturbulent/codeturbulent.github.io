@@ -1,4 +1,4 @@
-# CodeTurbulent — Open-Source Workbench
+# CodeTurbulent — Personal Website
 
 The personal site of **Himanshu Yadav**: builder, serial side-project starter, and fan of software that gets better when more people can poke at it.
 
@@ -8,12 +8,12 @@ The personal site of **Himanshu Yadav**: builder, serial side-project starter, a
 
 ## The idea
 
-**Useful things, built in the open.** Less “personal brand,” more “come look at what I’m making.”
+**The old dark-blue personal site, cleaned up.** Same straightforward spirit, with better spacing, readable type, and the projects I’m working on now.
 
+- A familiar dark-blue palette and a light variant, both with saved preference
 - Repo-first project stories with source and release links
 - Direct links to repositories, the Omnori org, and Discord
-- A warm, text-first light theme and a simple dark theme with saved preference
-- Casual copy and a hand-built personal-page feel
+- No personal photos or project screenshots
 - No framework, template, tracker, cookie banner, or runtime API dependency
 - Responsive layouts, keyboard focus, reduced-motion support, and no-JS fallbacks
 
@@ -42,7 +42,7 @@ Open <http://127.0.0.1:4173>.
 ├── index.html                 # Workbench, project stories, archive, community
 ├── 404.html                   # Custom not-found page
 ├── assets/
-│   ├── css/style.css          # Light workbench + System24 TUI dark theme
+│   ├── css/style.css          # Classic dark-blue theme and light variant
 │   ├── js/script.js           # Progressive enhancements only
 │   ├── fonts/                 # Self-hosted WOFF2 files
 │   ├── docs/resume.pdf        # Public résumé

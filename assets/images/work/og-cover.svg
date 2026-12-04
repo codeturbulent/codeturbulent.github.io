@@ -1,24 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f3f0e9"/>
-  <rect x="36" y="36" width="1128" height="558" fill="none" stroke="#19191b" stroke-width="3"/>
-  <text x="78" y="100" fill="#19191b" font-family="monospace" font-size="17" letter-spacing="2">~/CODETURBULENT</text>
-  <text x="78" y="226" fill="#19191b" font-family="Arial, sans-serif" font-size="74" font-weight="600" letter-spacing="-4">I build useful things,</text>
-  <rect x="72" y="258" width="858" height="100" fill="#c9f277"/>
-  <text x="86" y="334" fill="#18210f" font-family="Arial, sans-serif" font-size="74" font-weight="600" letter-spacing="-4">then share the source.</text>
-  <g transform="translate(82 440)">
-    <rect width="14" height="14" fill="#e8e4db"/>
-    <rect x="26" width="14" height="14" fill="#c0a4ff"/>
-    <rect x="52" width="14" height="14" fill="#e8e4db"/>
-    <rect x="78" width="14" height="14" fill="#c0a4ff"/>
-    <rect x="104" width="14" height="14" fill="#7357c8"/>
-    <rect x="130" width="14" height="14" fill="#c0a4ff"/>
-    <rect x="156" width="14" height="14" fill="#e8e4db"/>
-    <rect x="182" width="14" height="14" fill="#7357c8"/>
-    <rect x="208" width="14" height="14" fill="#c0a4ff"/>
-    <rect x="234" width="14" height="14" fill="#e8e4db"/>
-    <rect x="260" width="14" height="14" fill="#c0a4ff"/>
-    <rect x="286" width="14" height="14" fill="#7357c8"/>
+  <rect width="1200" height="630" fill="#2b2d31"/>
+  <rect width="1200" height="84" fill="#2f6fd0"/>
+  <text x="64" y="55" fill="#ffffff" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="2">CODE TURBULENT</text>
+  <text x="64" y="220" fill="#fbfcff" font-family="Georgia, serif" font-size="68" font-weight="700">I build useful things,</text>
+  <text x="64" y="306" fill="#8bc0ff" font-family="Georgia, serif" font-size="68" font-style="italic">then share the source.</text>
+  <g transform="translate(64 382)">
+    <rect width="330" height="118" rx="12" fill="#33363b" stroke="#4b91f1" stroke-width="2"/>
+    <rect x="24" y="24" width="80" height="10" fill="#8bc0ff"/>
+    <rect x="24" y="50" width="250" height="8" fill="#c0c7d1"/>
+    <rect x="24" y="70" width="190" height="8" fill="#c0c7d1"/>
+    <rect x="410" width="330" height="118" rx="12" fill="#33363b" stroke="#4b91f1" stroke-width="2"/>
+    <rect x="434" y="24" width="100" height="10" fill="#8bc0ff"/>
+    <rect x="434" y="50" width="250" height="8" fill="#c0c7d1"/>
+    <rect x="434" y="70" width="210" height="8" fill="#c0c7d1"/>
+    <rect x="820" width="316" height="118" rx="12" fill="#33363b" stroke="#4b91f1" stroke-width="2"/>
+    <rect x="844" y="24" width="90" height="10" fill="#8bc0ff"/>
+    <rect x="844" y="50" width="240" height="8" fill="#c0c7d1"/>
+    <rect x="844" y="70" width="180" height="8" fill="#c0c7d1"/>
   </g>
-  <text x="82" y="526" fill="#65635f" font-family="monospace" font-size="15">HIMANSHU YADAV · OPEN-SOURCE TINKERER · LUCKNOW</text>
-  <text x="1110" y="526" fill="#7357c8" font-family="monospace" font-size="22" text-anchor="end">✳</text>
+  <text x="64" y="572" fill="#c0c7d1" font-family="monospace" font-size="15">HIMANSHU YADAV · OPEN-SOURCE TINKERER · LUCKNOW</text>
 </svg>
