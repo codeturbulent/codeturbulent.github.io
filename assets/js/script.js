@@ -1,9 +1,8 @@
-/* Small interactions only. The work should do the showing off. */
+/* Theme, year, and a way back to the top. That's all this page needs. */
 
 (() => {
   "use strict";
 
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const root = document.documentElement;
   const themeToggle = document.querySelector("#theme-toggle");
   const themeLabel = document.querySelector("#theme-label");
@@ -21,7 +20,7 @@
     );
     if (themeLabel) themeLabel.textContent = dark ? "Light" : "Dark";
     if (themeIcon) themeIcon.textContent = dark ? "☀" : "☾";
-    if (themeColor) themeColor.content = dark ? "#131315" : "#f3f0e9";
+    if (themeColor) themeColor.content = dark ? "#121311" : "#f7f7f2";
 
     if (persist) {
       try {
@@ -53,25 +52,9 @@
   document.querySelector("#back-to-top")?.addEventListener("click", () => {
     window.scrollTo({
       top: 0,
-      behavior: reducedMotion.matches ? "auto" : "smooth",
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth",
     });
   });
-
-  const reveals = document.querySelectorAll(".reveal");
-  if (reducedMotion.matches || !("IntersectionObserver" in window)) {
-    reveals.forEach((element) => element.classList.add("is-visible"));
-  } else {
-    const observer = new IntersectionObserver(
-      (entries, currentObserver) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add("is-visible");
-          currentObserver.unobserve(entry.target);
-        });
-      },
-      { rootMargin: "0px 0px -35px", threshold: 0.05 },
-    );
-
-    reveals.forEach((element) => observer.observe(element));
-  }
 })();

@@ -11,10 +11,9 @@ The personal site of **Himanshu Yadav**: builder, serial side-project starter, a
 **Useful things, built in the open.** Less “personal brand,” more “come look at what I’m making.”
 
 - Repo-first project stories with source and release links
-- A self-hosted GitHub contribution graph and direct community links
-- Warm paper, hard ink borders, lime highlights, and lavender accents
-- A System24-inspired TUI dark theme with saved/system preference
-- Casual copy, custom SVG illustrations, and no corporate case-study voice
+- Direct links to repositories, the Omnori org, and Discord
+- A warm, text-first light theme and a simple dark theme with saved preference
+- Casual copy and a hand-built personal-page feel
 - No framework, template, tracker, cookie banner, or runtime API dependency
 - Responsive layouts, keyboard focus, reduced-motion support, and no-JS fallbacks
 
@@ -22,9 +21,8 @@ The personal site of **Himanshu Yadav**: builder, serial side-project starter, a
 
 - Semantic HTML5 and native `<details>` disclosure
 - Modern CSS with custom properties and grid
-- A small amount of vanilla JavaScript for theme, reveals, and the year
+- A small amount of vanilla JavaScript for theme, year, and back-to-top
 - Self-hosted Inter and IBM Plex Mono font files
-- Hand-authored SVG project illustrations
 - GitHub Pages
 
 ## Run locally
@@ -49,9 +47,9 @@ Open <http://127.0.0.1:4173>.
 │   ├── fonts/                 # Self-hosted WOFF2 files
 │   ├── docs/resume.pdf        # Public résumé
 │   └── images/
-│       ├── work/              # SVG project illustrations + Open Graph cover
-│       ├── optimized/         # WebP client screenshots
-│       └── projects/          # Original client screenshots
+│       ├── work/              # Open Graph cover
+│       ├── optimized/         # Logo and Open Graph assets
+│       └── projects/          # Original client screenshots (not used on the page)
 ├── site.webmanifest
 ├── robots.txt
 ├── sitemap.xml
@@ -62,10 +60,9 @@ Open <http://127.0.0.1:4173>.
 
 - **Featured builds:** edit the three `.project` articles in `index.html`.
 - **Archive:** add or remove rows in `.archive-list`; update the visible count in `.archive-count`.
-- **Community links:** edit `.community-links` and the contribution-card caption.
+- **Community links:** edit `.community-links`.
 - **Experience:** edit the `.experience-row` entries.
-- **Project art:** create a flat, consistent SVG in `assets/images/work/` and update its `src`, dimensions, and alt text.
-- **Theme:** update the custom properties at the top of `assets/css/style.css`; dark-mode TUI overrides live under `:root[data-theme="dark"]`.
+- **Theme:** update the custom properties at the top of `assets/css/style.css`; dark-mode values live under `:root[data-theme="dark"]`.
 
 Keep the copy casual, specific, and welcoming. Prefer a useful link or a precise sentence over another polished paragraph.
 
